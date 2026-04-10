@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<facilities>
+    <facility id="1">
+        <name>Kigali University Teaching Hospital</name>
+        <type>hospital</type>
+        <district>Gasabo</district>
+        <coordinates>
+            <latitude>-1.9536</latitude>
+            <longitude>30.0605</longitude>
+        </coordinates>
+        <services>
+            <service>emergency</service>
+            <service>surgery</service>
+            <service>maternity</service>
+            <service>pediatrics</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="2">
+        <name>Kibagabaga District Hospital</name>
+        <type>hospital</type>
+        <district>Gasabo</district>
+        <coordinates>
+            <latitude>-1.9278</latitude>
+            <longitude>30.1045</longitude>
+        </coordinates>
+        <services>
+            <service>emergency</service>
+            <service>maternity</service>
+            <service>general</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="3">
+        <name>Remera Health Center</name>
+        <type>health_center</type>
+        <district>Gasabo</district>
+        <coordinates>
+            <latitude>-1.9502</latitude>
+            <longitude>30.1123</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>vaccination</service>
+            <service>maternity</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="4">
+        <name>Kicukiro Health Center</name>
+        <type>health_center</type>
+        <district>Kicukiro</district>
+        <coordinates>
+            <latitude>-1.9823</latitude>
+            <longitude>30.0721</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>vaccination</service>
+            <service>family planning</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="5">
+        <name>Nyamirambo Clinic</name>
+        <type>clinic</type>
+        <district>Nyarugenge</district>
+        <coordinates>
+            <latitude>-1.9901</latitude>
+            <longitude>30.0412</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>pharmacy</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="6">
+        <name>Muhima District Hospital</name>
+        <type>hospital</type>
+        <district>Nyarugenge</district>
+        <coordinates>
+            <latitude>-1.9567</latitude>
+            <longitude>30.0489</longitude>
+        </coordinates>
+        <services>
+            <service>emergency</service>
+            <service>surgery</service>
+            <service>general</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="7">
+        <name>Masaka Hospital</name>
+        <type>hospital</type>
+        <district>Kicukiro</district>
+        <coordinates>
+            <latitude>-2.0123</latitude>
+            <longitude>30.0891</longitude>
+        </coordinates>
+        <services>
+            <service>emergency</service>
+            <service>maternity</service>
+            <service>pediatrics</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="8">
+        <name>Kanombe Health Center</name>
+        <type>health_center</type>
+        <district>Kicukiro</district>
+        <coordinates>
+            <latitude>-1.9734</latitude>
+            <longitude>30.1398</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>vaccination</service>
+            <service>family planning</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="9">
+        <name>Kimironko Health Center</name>
+        <type>health_center</type>
+        <district>Gasabo</district>
+        <coordinates>
+            <latitude>-1.9401</latitude>
+            <longitude>30.1187</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>maternity</service>
+            <service>vaccination</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+    <facility id="10">
+        <name>Gikondo Clinic</name>
+        <type>clinic</type>
+        <district>Kicukiro</district>
+        <coordinates>
+            <latitude>-1.9789</latitude>
+            <longitude>30.0654</longitude>
+        </coordinates>
+        <services>
+            <service>consultation</service>
+            <service>pharmacy</service>
+        </services>
+        <last_updated>2026-04-06</last_updated>
+    </facility>
+</facilities>
