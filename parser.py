@@ -38,16 +38,16 @@ if __name__ == "__main__":
     with open ("data\\facilities.json", "w") as f:
         json.dump(result, f, indent=4)
 
-#Write a function in parser.py that reads that last_updated string from facilities.json
-def normalize_date(date_string):
-    return parse(date_string)
+    #Write a function in parser.py that reads that last_updated string from facilities.json
+    def normalize_date(date_string):
+        return parse(date_string)
 
-with open("data\\facilities.json", "r") as fa:
-    data = json.load(fa)
-    dataDateTime = []
-    for x in data:
-        dataObj = normalize_date(x["last_updated"])
-        dataDateTime.append(dataObj)
-    print(dataDateTime)    
+    with open("data\\facilities.json", "r") as fa:
+        data = json.load(fa)
+        dataDateTime = []
+        for x in data:
+            dataObj = normalize_date(x["last_updated"])
+            dataDateTime.append(dataObj)
+        print(dataDateTime)    
 
 
