@@ -7,6 +7,14 @@ host = "localhost"
 port = 8080
 
 class FacilityHandler(BaseHTTPRequestHandler):
+
+    def do_OPTIONS(self):
+        self.send_response(200)
+        self.send_header('Access-Control-Allow-Origin', '*')
+        self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS')
+        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+        self.end_headers()
+
     def do_GET(self):
         parsed = urlparse(self.path)
         params = parse_qs(parsed.query)
@@ -27,6 +35,7 @@ class FacilityHandler(BaseHTTPRequestHandler):
 
             self.send_response(200)
             self.send_header("Content-type", "application/json")
+            self.send_header('Access-Control-Allow-Origin', '*')
             self.end_headers()
             self.wfile.write(bytes(json.dumps(data, indent=2), "utf-8"))
 
@@ -46,17 +55,20 @@ class FacilityHandler(BaseHTTPRequestHandler):
             if result:
                 self.send_response(200)
                 self.send_header("Content-type", "application/json")
+                self.send_header('Access-Control-Allow-Origin', '*')
                 self.end_headers()
                 self.wfile.write(bytes(json.dumps(result, indent=2), "utf-8"))
             else:
                 self.send_response(404)
                 self.send_header("Content-type", "application/json")
+                self.send_header('Access-Control-Allow-Origin', '*')
                 self.end_headers()
                 self.wfile.write(bytes('{"error": "not found"}', "utf-8"))    
          # anything else as URL   
         else:
             self.send_response(404)
             self.send_header("Content-type", "application/json")
+            self.send_header('Access-Control-Allow-Origin', '*')
             self.end_headers()
             self.wfile.write(bytes('{"error": "not found"}', "utf-8"))
 
@@ -67,3 +79,4 @@ try:
 except KeyboardInterrupt:
     print("\nShutting down")
     server.server_close()
+    
