@@ -29,9 +29,9 @@ class FacilityHandler(BaseHTTPRequestHandler):
             facility_type = params.get("type", [None])[0]
 
             if "district" in params:
-                    data = [f for f in data if f["district"] == district]
+                    data = [f for f in data if f["district"].lower() == district.lower()]
             if "type" in params:
-                    data = [f for f in data if f["type"] == facility_type]
+                    data = [f for f in data if f["type"].lower() == facility_type.lower()]
 
             self.send_response(200)
             self.send_header("Content-type", "application/json")
